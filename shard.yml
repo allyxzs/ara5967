@@ -1,0 +1,10 @@
+name: ara5967
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Milk & Artisan Cheese Chronicler — Cheese room and maturation diary (ARA 5967, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5967:
+    main: src/main.cr
