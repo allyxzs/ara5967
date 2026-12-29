@@ -1,0 +1,33 @@
+{
+ "n": 5967,
+ "name": "Milk & Artisan Cheese Chronicler",
+ "function": "Cheese room and maturation diary",
+ "palette": "#fffffc",
+ "layout": "barn",
+ "port": 59670,
+ "defaults": [
+  50.0,
+  12.5,
+  3.0,
+  9.0
+ ],
+ "result": [
+  37.5,
+  4.17,
+  39.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (dairy tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 78 a38 30 0 0 1 72 0 Z\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M16 92 h88\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"4\"/><circle cx=\"72\" cy=\"58\" r=\"4\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"4\"/></svg>"
+}
